@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaSalud Perú - Catálogo</title>
+    <link rel="stylesheet" href="css/catalogo.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body class="pagina-catalogo sin-barra-inferior">
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <img src="img/cruz-logo.jpg" alt="Logo Cruz" class="cruz-img">
+            <h1>FarmaSalud Perú</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="actual" href="catalogo.html">Catálogo</a></li>
+                <li><a href="registro.html">Delivery</a></li>
+                <li><a href="alerta.html">Alerta</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li>
+                    <div id="auth-container">
+                        <a href="login.html" class="btn-login-header">Iniciar Sesión</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-container ancho">
+        <nav class="ruta-catalogo" aria-label="Ruta de navegación"><a href="index.html">Inicio</a> / <span aria-current="page">Catálogo</span></nav>
+        <section class="banner-pagina">
+            <h2>Catálogo de medicamentos</h2>
+            <p>Consulta las presentaciones, los precios referenciales y la disponibilidad.</p>
+        </section>
+
+        <div class="catalogo-layout">
+            <aside class="filtros-lateral" aria-label="Filtros">
+                <h3>Tipo de venta</h3>
+                <button type="button" class="filtro-op activo" data-filtro="todos" aria-pressed="true">Todos</button>
+                <button type="button" class="filtro-op" data-filtro="libre" aria-pressed="false">Venta libre</button>
+                <button type="button" class="filtro-op" data-filtro="receta" aria-pressed="false">Bajo prescripción</button>
+            </aside>
+
+            <div>
+                <div class="barra-busqueda">
+                    <div class="campo-busqueda">
+                        <label for="buscar">Buscar medicamento</label>
+                        <input type="search" id="buscar" placeholder="Ejemplo: ibuprofeno" autocomplete="off">
+                    </div>
+                    <p id="contador" class="contador" aria-live="polite">4 medicamentos</p>
+                </div>
+
+                <div class="grid-container" id="grid-catalogo">
+                    <article class="card" data-tipo="libre" data-nombre="panadol forte 500 mg panadol forte">
+                        <span class="badge libre">Venta libre</span>
+                        <img src="img/panadol.png" alt="Panadol Forte" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 20 tabletas</span>
+                            <h4>Panadol Forte 500 mg</h4>
+                            <p class="stock-tag disponible">Disponible en stock</p>
+                            <p class="price">S/ 4.20 <small>Precio referencial</small></p>
+                            <button type="button" class="btn-card" data-agregar="panadol-forte-500">+ Agregar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="libre" data-nombre="ibuprofeno 400 mg ibuprofeno">
+                        <span class="badge libre">Venta libre</span>
+                        <img src="img/Ibuprofeno.png" alt="Ibuprofeno" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 10 tabletas</span>
+                            <h4>Ibuprofeno 400 mg</h4>
+                            <p class="stock-tag disponible">Disponible en stock</p>
+                            <p class="price">S/ 3.50 <small>Precio referencial</small></p>
+                            <button type="button" class="btn-card" data-agregar="ibuprofeno-400">+ Agregar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="receta" data-nombre="amoxicilina 500 mg amoxicilina">
+                        <span class="badge receta">Requiere receta</span>
+                        <img src="img/amoxicilina.png" alt="Amoxicilina" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 10 tabletas</span>
+                            <h4>Amoxicilina 500 mg</h4>
+                            <p class="stock-tag disponible">Disponible en stock</p>
+                            <p class="price">S/ 15.20 <small>Precio referencial</small></p>
+                            <button type="button" class="btn-card" data-agregar="amoxicilina-500">+ Agregar al carrito</button>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="receta" data-nombre="losartán potásico 50 mg losartán potásico">
+                        <span class="badge receta">Requiere receta</span>
+                        <img src="img/LosartanPotasico.jpg" alt="Losartán Potásico" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 30 tabletas</span>
+                            <h4>Losartán Potásico 50 mg</h4>
+                            <p class="stock-tag agotado">Agotado temporalmente</p>
+                            <p class="price">S/ 12.00 <small>Precio referencial</small></p>
+                            <span class="btn-card btn-deshabilitado" aria-disabled="true">No disponible</span>
+                        </div>
+                    </article>
+                </div>
+                <p id="sin-resultados" class="sin-resultados" hidden>No encontramos medicamentos con ese nombre. Prueba con otra palabra o cambia el tipo de venta.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h5>FarmaSalud Perú</h5>
+                <p>Portal informativo de orientación farmacéutica, consulta de medicamentos y entrega a domicilio.</p>
+            </div>
+            <div>
+                <h5>Navega</h5>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="ubicacion.html">Sedes</a>
+            </div>
+            <div>
+                <h5>Servicios</h5>
+                <a href="registro.html">Delivery</a>
+                <a href="orientacion.html">Orientación farmacéutica</a>
+                <a href="alerta.html">Recordatorio de receta</a>
+            </div>
+            <div>
+                <h5>Mi cuenta</h5>
+                <a href="login.html">Iniciar sesión</a>
+                <a href="consulta.html">Mis pedidos</a>
+            </div>
+        </div>
+        <p class="pie-copy">&copy; 2026 FarmaSalud Perú - Portal Informativo de Orientación Farmacéutica.</p>
+    </footer>
+
+    <script type="module" src="js/auth/auth.js"></script>
+    <script type="module" src="js/carrito/carrito.js"></script>
+    <script type="module" src="js/catalogo/catalogo.js"></script>
+</body>
+</html>

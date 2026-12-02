@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaSalud Perú - Alerta</title>
+    <link rel="stylesheet" href="css/alerta.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body class="sin-barra-inferior">
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <img src="img/cruz-logo.jpg" alt="Logo Cruz" class="cruz-img">
+            <h1>FarmaSalud Perú</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="registro.html">Delivery</a></li>
+                <li><a class="actual" href="alerta.html">Alerta</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li>
+                    <div id="auth-container">
+                        <a href="login.html" class="btn-login-header">Iniciar Sesión</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-container">
+        <section class="content-section">
+            <div class="recordatorio-header text-center">
+                <img src="img/campana alerta.jpg" alt="Alerta" class="icono-campana-pulso">
+                <h2>Recordatorio de Renovación de Receta</h2>
+                <p>Registra tu tratamiento continuo y te mostraremos cuándo se acaba tu medicamento, para que renueves a tiempo.</p>
+            </div>
+
+            <div id="aviso-urgente" class="aviso-urgente" role="alert" hidden></div>
+
+            <div class="recordatorio-layout">
+                <!-- FORMULARIO -->
+                <form id="form-recordatorio" class="card-form" novalidate>
+                    <h3>Nuevo recordatorio</h3>
+
+                    <label for="medicamento">Medicamento</label>
+                    <input type="text" id="medicamento" list="lista-medicamentos" placeholder="Ej. Losartán Potásico 50 mg" required>
+                    <datalist id="lista-medicamentos">
+                        <option value="Panadol Forte 500 mg">
+                        <option value="Ibuprofeno 400 mg">
+                        <option value="Amoxicilina 500 mg">
+                        <option value="Losartán Potásico 50 mg">
+                    </datalist>
+
+                    <div class="fila-doble">
+                        <div>
+                            <label for="fecha-inicio">Inicio del tratamiento</label>
+                            <input type="date" id="fecha-inicio" required>
+                        </div>
+                        <div>
+                            <label for="duracion">Dura (días)</label>
+                            <input type="number" id="duracion" min="1" max="365" placeholder="30" required>
+                        </div>
+                    </div>
+
+                    <label for="anticipacion">Avisarme con anticipación</label>
+                    <select id="anticipacion">
+                        <option value="3">3 días antes</option>
+                        <option value="5" selected>5 días antes</option>
+                        <option value="7">7 días antes</option>
+                        <option value="10">10 días antes</option>
+                    </select>
+
+                    <p id="error-form" class="error-form" role="alert" hidden></p>
+                    <button type="submit" class="btn-guardar">Activar recordatorio</button>
+                    <p class="nota-local">Tus recordatorios se guardan en este dispositivo y se revisan cada vez que abres esta página.</p>
+                </form>
+
+                <!-- LISTA -->
+                <div class="card-lista">
+                    <h3>Mis recordatorios</h3>
+                    <ul id="lista-recordatorios" class="lista-recordatorios"></ul>
+                    <p id="vacio" class="vacio">Aún no tienes recordatorios activos.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h5>FarmaSalud Perú</h5>
+                <p>Portal informativo de orientación farmacéutica, consulta de medicamentos y entrega a domicilio.</p>
+            </div>
+            <div>
+                <h5>Navega</h5>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="ubicacion.html">Sedes</a>
+            </div>
+            <div>
+                <h5>Servicios</h5>
+                <a href="registro.html">Delivery</a>
+                <a href="orientacion.html">Orientación farmacéutica</a>
+                <a href="alerta.html">Recordatorio de receta</a>
+            </div>
+            <div>
+                <h5>Mi cuenta</h5>
+                <a href="login.html">Iniciar sesión</a>
+                <a href="consulta.html">Mis pedidos</a>
+            </div>
+        </div>
+        <p class="pie-copy">&copy; 2026 FarmaSalud Perú - Portal Informativo de Orientación Farmacéutica.</p>
+    </footer>
+
+    <script type="module" src="js/auth/auth.js"></script>
+    <script type="module" src="js/carrito/carrito.js"></script>
+    <script type="module" src="js/alerta/alerta.js"></script>
+</body>
+</html>

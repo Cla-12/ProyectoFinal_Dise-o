@@ -1,0 +1,87 @@
+/* --- RESET BÁSICO --- */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+body { background-color: #f5faf7; color: #333; padding-bottom: 70px; }
+input[type="radio"], #check-confirmacion { display: none; }
+
+/* --- ENCABEZADO Y DEGRADADO --- */
+header { background: linear-gradient(135deg, #d3f1e3 0%, #eaf8f1 55%, #ffffff 100%); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.logo { display: flex; align-items: center; gap: 10px; }
+.cruz-img { width: 35px; height: 35px; object-fit: contain; }
+
+/* --- MENÚ SUPERIOR --- */
+nav ul { display: flex; list-style: none; gap: 15px; }
+nav ul a { cursor: pointer; color: #08452f; font-weight: bold; text-decoration: none; padding: 6px 10px; border-radius: 4px; transition: color 0.3s ease, background-color 0.3s ease; }
+nav ul a:hover { color: #fff; background-color: #0b6148; }
+nav ul li a.btn-login-header { display: inline-block; text-decoration: none; background-color: #0b6148; color: #ffffff !important; font-weight: bold; padding: 6px 14px; border-radius: 20px; transition: background-color 0.3s ease, transform 0.2s ease; }
+nav ul li a.btn-login-header:hover { background-color: #08452f; transform: scale(1.04); }
+
+/* --- CONTENEDORES --- */
+.main-container { max-width: 1000px; margin: 20px auto; padding: 0 15px; }
+.content-section { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); animation: fadeInUp 0.4s ease; }
+
+/* --- BARRA NAVEGACIÓN INFERIOR FIJA --- */
+.bottom-nav { position: fixed; bottom: 0; left: 0; width: 100%; height: 60px; background-color: #ffffff; display: flex; justify-content: space-around; align-items: center; box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1); z-index: 1000; }
+.nav-btn { background: none; color: #666; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.75rem; cursor: pointer; width: 100%; height: 100%; transition: color 0.3s; }
+.nav-icon-img { width: 22px; height: 22px; object-fit: contain; margin-bottom: 2px; }
+.nav-btn:hover { color: #0b6148; }
+.nav-btn.activo { color: #0b6148; font-weight: bold; }
+
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+footer { text-align: center; padding: 15px; background-color: #e0e0e0; margin-top: 20px; }
+
+/* --- SECCIÓN ALERTA Y RECORDATORIO --- */
+.recordatorio-header { margin-bottom: 20px; }
+.icono-campana-pulso { width: 55px; height: 55px; object-fit: contain; animation: pulsoCampana 1.5s infinite ease-in-out; margin-bottom: 10px; }
+@keyframes pulsoCampana { 0% { transform: scale(1); } 50% { transform: scale(1.3) rotate(8deg); } 100% { transform: scale(1); } }
+.recordatorio-header p { color: #555; max-width: 560px; margin: 6px auto 0; line-height: 1.4; }
+.recordatorio-header h2 { color: #08452f; }
+
+.aviso-urgente { max-width: 760px; margin: 0 auto 18px; padding: 12px 16px; background: #fff3cd; color: #664d03; border: 1px solid #ffe69c; border-left: 5px solid #e0a800; border-radius: 6px; line-height: 1.4; }
+.aviso-urgente[hidden], .error-form[hidden] { display: none; }
+
+.recordatorio-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.card-form, .card-lista { background: #f1fbf6; border: 1px solid #c5ecd9; border-radius: 10px; padding: 18px; }
+.card-form h3, .card-lista h3 { color: #0b6148; margin-bottom: 12px; }
+.card-form label { display: block; font-size: 0.9rem; font-weight: bold; color: #08452f; margin: 12px 0 4px; }
+.card-form input, .card-form select { width: 100%; padding: 9px 10px; border: 1px solid #b7d9c8; border-radius: 6px; background: #fff; font-size: 0.95rem; }
+.card-form input:focus, .card-form select:focus { outline: 2px solid #0b6148; outline-offset: 1px; }
+.fila-doble { display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; }
+.btn-guardar { width: 100%; margin-top: 16px; padding: 11px; background: #0b6148; color: #fff; border: none; border-radius: 6px; font-weight: bold; font-size: 1rem; cursor: pointer; transition: background-color 0.3s ease, transform 0.2s ease; }
+.btn-guardar:hover { background: #08452f; transform: scale(1.02); }
+.error-form { margin-top: 12px; color: #b3261e; font-size: 0.9rem; }
+.nota-local { margin-top: 10px; font-size: 0.8rem; color: #666; text-align: center; }
+
+.lista-recordatorios { list-style: none; display: grid; gap: 10px; }
+.item-recordatorio { background: #fff; border: 1px solid #d6eadf; border-left: 5px solid #0b6148; border-radius: 8px; padding: 12px; display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; animation: fadeInUp 0.3s ease; }
+.item-recordatorio.pronto { border-left-color: #e0a800; }
+.item-recordatorio.vencido { border-left-color: #c62828; }
+.item-recordatorio strong { display: block; color: #08452f; margin-bottom: 3px; }
+.item-recordatorio small { display: block; color: #666; line-height: 1.4; }
+.estado { display: inline-block; margin-top: 6px; padding: 2px 10px; border-radius: 12px; font-size: 0.78rem; font-weight: bold; background: #d4edda; color: #155724; }
+.pronto .estado { background: #fff3cd; color: #664d03; }
+.vencido .estado { background: #f8d7da; color: #721c24; }
+.btn-eliminar { background: none; border: 1px solid #ddd; color: #666; border-radius: 6px; padding: 4px 9px; cursor: pointer; font-size: 0.8rem; }
+.btn-eliminar:hover { border-color: #c62828; color: #c62828; }
+.vacio { color: #777; text-align: center; padding: 14px 0; }
+.vacio[hidden] { display: none; }
+
+@media (max-width: 760px) { .recordatorio-layout { grid-template-columns: 1fr; } header { flex-direction: column; gap: 8px; } }
+.text-center { text-align: center; }
+/* ===== Animación suave en imágenes ===== */
+@keyframes latidoCruz { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+@keyframes flotarIcono { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes rebotarIcono { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } 70% { transform: translateY(-3px); } }
+
+.cruz-img { animation: latidoCruz 2.5s ease-in-out infinite; }
+.servicio-icon-img { animation: flotarIcono 3s ease-in-out infinite; }
+.servicio-card:nth-child(2) .servicio-icon-img { animation-delay: 0.4s; }
+.servicio-card:nth-child(3) .servicio-icon-img { animation-delay: 0.8s; }
+.servicio-card:nth-child(4) .servicio-icon-img { animation-delay: 1.2s; }
+.card-img { transition: transform 0.4s ease; }
+.card:hover .card-img { transform: scale(1.1); }
+.nav-btn:hover .nav-icon-img { animation: rebotarIcono 0.5s ease; }
+.nav-btn.activo .nav-icon-img { animation: rebotarIcono 0.7s ease 0.3s; }
+@media (prefers-reduced-motion: reduce) {
+    .cruz-img, .servicio-icon-img, .nav-icon-img, .card-img { animation: none !important; transition: none !important; }
+}

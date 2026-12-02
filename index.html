@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmaSalud Perú - Portal Informativo</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body class="sin-barra-inferior">
+
+    <!-- ENCABEZADO -->
+    <header>
+        <div class="logo">
+            <img src="img/cruz-logo.jpg" alt="Logo Cruz" class="cruz-img">
+            <h1>FarmaSalud Perú</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a class="actual" href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="registro.html">Delivery</a></li>
+                <li><a href="alerta.html">Alerta</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li>
+                    <div id="auth-container">
+                        <a href="login.html" class="btn-login-header">Iniciar Sesión</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-container ancho">
+        <section class="hero">
+            <div class="hero-texto">
+                <h2 class="titulo-bienvenida"><span>Bienvenido a</span> <span>FarmaSalud Perú</span></h2>
+                <p>Portal de orientación farmacéutica, consulta de medicamentos y entrega a domicilio. Encuentra información clara, atención personalizada y opciones para recibir tus medicamentos.</p>
+                <div class="hero-botones">
+                    <a href="catalogo.html" class="btn-primary">Ver catálogo</a>
+                    <a href="registro.html" class="btn-secundario">Solicitar delivery</a>
+                </div>
+            </div>
+            <img src="img/portada_farmacia.jpg" alt="Farmacéutica atendiendo en la farmacia" class="hero-foto">
+        </section>
+
+        <h3 class="titulo-seccion">Nuestros servicios</h3>
+        <div class="grid-servicios">
+                <article class="servicio-card">
+                    <span class="servicio-icono"><img src="img/orientacion.png" alt="Orientación" class="servicio-icon-img"></span>
+                    <h4>Orientación farmacéutica</h4>
+                    <p>Aprende a usar tus medicamentos con seguridad: dosis, conservación y cuándo consultar.</p>
+                    <a href="#consulta-profesional" class="enlace-servicio" data-abrir-consulta>Consultar con un profesional</a>
+                </article>
+                <article class="servicio-card">
+                    <span class="servicio-icono"><img src="img/delivery_domicilio.jpg" alt="Delivery" class="servicio-icon-img"></span>
+                    <h4>Delivery a domicilio</h4>
+                    <p>Registra tu solicitud y consulta la tarifa de entrega.</p>
+                    <a href="registro.html" class="enlace-servicio">Solicitar envío</a>
+                </article>
+                <article class="servicio-card">
+                    <span class="servicio-icono"><img src="img/Alerta2.png" alt="Recordatorio" class="servicio-icon-img"></span>
+                    <h4>Recordatorio de tratamiento</h4>
+                    <p>Programa avisos para renovar tus recetas continuas a tiempo.</p>
+                    <a href="alerta.html" class="enlace-servicio">Ver alertas</a>
+                </article>
+        </div>
+
+        <div class="vistos">
+            <div class="vistos-cab"><h3 class="titulo-seccion">Los más vistos</h3><a href="catalogo.html">Ver todo el catálogo ›</a></div>
+            <div class="grid-vistos">
+                    <article class="card" data-tipo="libre" data-nombre="panadol forte 500 mg panadol forte">
+                        <span class="badge libre">Venta libre</span>
+                        <img src="img/panadol.png" alt="Panadol Forte" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 20 tabletas</span>
+                            <h4>Panadol Forte 500 mg</h4>
+                            
+                            <p class="price">S/ 4.20 <small>Precio referencial</small></p>
+                            <a href="catalogo.html" class="btn-card">Ver en catálogo</a>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="libre" data-nombre="ibuprofeno 400 mg ibuprofeno">
+                        <span class="badge libre">Venta libre</span>
+                        <img src="img/Ibuprofeno.png" alt="Ibuprofeno" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 10 tabletas</span>
+                            <h4>Ibuprofeno 400 mg</h4>
+                            
+                            <p class="price">S/ 3.50 <small>Precio referencial</small></p>
+                            <a href="catalogo.html" class="btn-card">Ver en catálogo</a>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="receta" data-nombre="amoxicilina 500 mg amoxicilina">
+                        <span class="badge receta">Requiere receta</span>
+                        <img src="img/amoxicilina.png" alt="Amoxicilina" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 10 tabletas</span>
+                            <h4>Amoxicilina 500 mg</h4>
+                            
+                            <p class="price">S/ 15.20 <small>Precio referencial</small></p>
+                            <a href="catalogo.html" class="btn-card">Ver en catálogo</a>
+                        </div>
+                    </article>
+                    <article class="card" data-tipo="receta" data-nombre="losartán potásico 50 mg losartán potásico">
+                        <span class="badge receta">Requiere receta</span>
+                        <img src="img/LosartanPotasico.jpg" alt="Losartán Potásico" class="card-img">
+                        <div class="card-body">
+                            <span class="presentation">Caja de 30 tabletas</span>
+                            <h4>Losartán Potásico 50 mg</h4>
+                            
+                            <p class="price">S/ 12.00 <small>Precio referencial</small></p>
+                            <a href="catalogo.html" class="btn-card">Ver en catálogo</a>
+                        </div>
+                    </article>
+            </div>
+        </div>
+        <details class="consulta-profesional" id="consulta-profesional">
+            <summary>Consultar con un profesional</summary>
+            <div class="contenido-consulta">
+                <h3>Orientación farmacéutica presencial</h3>
+                <p>Lleva tu receta si la tienes, una lista de los medicamentos que usas y tus preguntas. Revisa los horarios antes de visitar una sede.</p>
+                <div class="temas">
+            <details class="tema" open>
+                <summary>Antes de tomar un medicamento</summary>
+                <ul><li>Lee el prospecto y confirma el nombre, la concentración y la fecha de vencimiento.</li><li>Sigue la indicación de tu médico o farmacéutico; no cambies la dosis por tu cuenta.</li><li>Informa si tienes alergias, si estás embarazada o en periodo de lactancia, o si tomas otros medicamentos.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Cómo tomarlo correctamente</summary>
+                <ul><li>Respeta la dosis y los horarios indicados; usar una alarma ayuda a no olvidarlos.</li><li>Si olvidas una dosis, no tomes el doble: consulta a tu farmacéutico o médico.</li><li>No tritures ni abras tabletas o cápsulas sin preguntar; algunas están diseñadas para liberarse lentamente.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Antibióticos: uso responsable</summary>
+                <ul><li>Se usan solo con receta médica.</li><li>Completa el tratamiento indicado aunque te sientas mejor.</li><li>No los compartas ni guardes sobrantes para otra ocasión.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Venta libre y bajo prescripción</summary>
+                <ul><li>Los de venta libre sirven para molestias leves y por tiempo corto.</li><li>Los de venta bajo prescripción requieren una receta médica vigente.</li><li>Si los síntomas persisten o empeoran, consulta con un profesional de salud.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Precauciones e interacciones</summary>
+                <ul><li>Evita combinar varios productos que tengan el mismo principio activo.</li><li>Consulta antes de mezclar medicamentos con alcohol, suplementos o plantas medicinales.</li><li>En niños, adultos mayores, embarazo y lactancia, pide orientación antes de usar cualquier medicamento.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Conservación y desecho</summary>
+                <ul><li>Guárdalos en un lugar fresco y seco, protegidos de la luz y fuera del alcance de los niños.</li><li>Evita el baño y la cocina: la humedad y el calor deterioran los medicamentos.</li><li>No uses medicamentos vencidos ni con el envase dañado.</li></ul>
+            </details>
+            <details class="tema">
+                <summary>Cuándo acudir a un médico</summary>
+                <ul><li>Si aparecen ronchas extensas, hinchazón de cara o labios, o dificultad para respirar, busca atención de emergencia de inmediato.</li><li>Si la fiebre o el dolor no ceden o se intensifican.</li><li>Si tienes un tratamiento continuo (por ejemplo, para la presión), no lo suspendas sin consultar y renueva tu receta a tiempo.</li></ul>
+            </details>
+                            </div>
+                <a href="ubicacion.html" class="btn-primary">Ver sede y horario</a>
+            </div>
+        </details>
+    </main>
+
+    <footer class="pie">
+        <div class="pie-columnas">
+            <div>
+                <h5>FarmaSalud Perú</h5>
+                <p>Portal informativo de orientación farmacéutica, consulta de medicamentos y entrega a domicilio.</p>
+            </div>
+            <div>
+                <h5>Navega</h5>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="ubicacion.html">Sedes</a>
+            </div>
+            <div>
+                <h5>Servicios</h5>
+                <a href="registro.html">Delivery</a>
+                <a href="orientacion.html">Orientación farmacéutica</a>
+                <a href="alerta.html">Recordatorio de receta</a>
+            </div>
+            <div>
+                <h5>Mi cuenta</h5>
+                <a href="login.html">Iniciar sesión</a>
+                <a href="consulta.html">Mis pedidos</a>
+            </div>
+        </div>
+        <p class="pie-copy">&copy; 2026 FarmaSalud Perú - Portal Informativo de Orientación Farmacéutica.</p>
+    </footer>
+
+    <script type="module" src="js/auth/auth.js"></script>
+    <script type="module" src="js/carrito/carrito.js"></script>
+    <script>
+        const consulta = document.getElementById('consulta-profesional');
+        document.querySelector('[data-abrir-consulta]').addEventListener('click', () => {
+            consulta.open = true;
+            consulta.querySelector('summary').focus({ preventScroll: true });
+        });
+    </script>
+</body>
+</html>
